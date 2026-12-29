@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<title>Residentie Baert</title>
+<meta name="demo" content="1"><meta name="claude:search" content="Een voorbeeld van een one-pager voor een appartement te koop, in het Nederlands. Bezoekers bekijken getekende kamers en een plattegrond, en kiezen een dag en uur voor een bezichtiging; de tekening toont dan de stand van de zon. Wijnrood, lichtblauw en geel. Ook: vastgoedpagina, landingspagina, boekingskalender.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Appartement te koop met twee slaapkamers en een breed terras. Bezichtigen op afspraak.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235a1828' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23f0c25c' d='M8 6h7v20H8zM17 6h7v20h-7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ysabeau:wght@300;400;500;600&display=swap">
+<style>
+:root{--wijn:#5a1828;--diep:#35101b;--lucht:#c6d6e0;--zon:#f0c25c;--wit:#fff;--inkt:#2a0d15;--goot:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;color-scheme:light;background:var(--wit);color:var(--inkt);font:400 18px/1.55 Ysabeau,Optima,Candara,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+h1,h2,h3,p,dl,dd,fieldset{margin:0;padding:0;border:0}
+h1,h2{font-weight:300;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(50px,7.4vw,112px)}h2{font-size:clamp(38px,5vw,68px)}h3{font-size:28px;font-weight:400;line-height:1.15}
+svg,img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--zon);outline-offset:3px}
+.band{padding:clamp(64px,9vw,136px) var(--goot)}
+.in{max-width:1320px;margin:auto}
+.knop{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border:0;border-radius:2px;background:var(--zon);color:var(--inkt);font:inherit;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer}
+.knop:hover{background:#ffd77c}.knop[disabled]{opacity:.55;cursor:default}
+
+.hero{position:relative;background:var(--wijn);color:#fff;overflow:hidden}
+.hero nav{position:absolute;z-index:2;inset:0 0 auto;display:flex;gap:8px 30px;padding:18px var(--goot)}
+.hero nav a{text-decoration:none;padding:10px 0;font-weight:500}.hero nav a:hover{text-decoration:underline}
+.beeld{height:clamp(620px,56.25vw,940px)}
+.woord{position:absolute;z-index:1;left:var(--goot);top:clamp(100px,10vw,170px);width:min(35vw,540px)}
+.woord p{font-size:clamp(18px,1.55vw,23px);line-height:1.45;margin:24px 0 32px;max-width:25em}
+
+.ruimtes{background:var(--lucht)}
+.ruimtes .in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(44px,5vw,76px) clamp(20px,3vw,44px)}
+.ruimtes h2{grid-column:1/-1;max-width:13em}
+figure{margin:0;grid-column:span 7}figure+figure{grid-column:span 5}figure.breed{grid-column:1/-1}
+figure>div{height:clamp(300px,42vw,600px);overflow:hidden}.breed>div{height:clamp(260px,36vw,560px)}
+figcaption{padding-top:18px}figcaption p{max-width:34em;margin-top:6px}
+.breed figcaption{display:grid;grid-template-columns:5fr 7fr;gap:0 44px}.breed figcaption p{margin:2px 0 0}
+
+.plan .in{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,96px);align-items:end}
+.plan h2{margin-bottom:28px}.plan .tek svg{height:auto;overflow:visible}
+.plan .tek text{font:500 .42px Ysabeau,Optima,sans-serif;fill:var(--inkt);font-variant-numeric:lining-nums}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:9px 0;border-bottom:1px solid #2a0d1526}
+dl dd{text-align:right;font-weight:500}dl .tot{font-size:26px;border:0;padding-top:18px}dl .tot dd{font-weight:400}
+.nota{font-size:16px;margin-top:22px;opacity:.8}
+
+.boek{background:var(--diep);color:#fff}
+.boek .kop{display:grid;grid-template-columns:7fr 5fr;gap:20px clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.boek .kop p{max-width:30em}
+.duo{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,80px)}
+.raam{height:clamp(260px,34vw,500px);overflow:hidden}
+.zon{margin-top:16px;font-size:20px;min-height:3.1em}
+legend{padding:0;font-weight:600;font-size:20px;margin-bottom:12px}
+fieldset+fieldset,.velden{margin-top:30px}
+.dagen{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:4px;padding:4px 4px 12px;margin:-4px;scrollbar-color:#ffffff55 transparent;scrollbar-width:thin}
+.keuze{position:relative;flex:none;scroll-snap-align:start}
+.keuze input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.keuze span{display:grid;place-items:center;min-height:48px;padding:8px 16px;border:1px solid #ffffff59;border-radius:2px;line-height:1.2;text-align:center;font-weight:500}
+.dagen .keuze span{min-width:84px;min-height:96px;align-content:center}.dagen b{font-size:34px;font-weight:300;line-height:1}
+.keuze input:hover+span{border-color:#fff}.keuze input:checked+span{background:var(--zon);border-color:var(--zon);color:var(--inkt)}
+.keuze input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.keuze input:disabled{cursor:default}.keuze input:disabled+span{border-color:#ffffff26;color:#ffffff8c;text-decoration:line-through}
+.tijden{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.velden label{display:block;font-weight:500}.velden .vol{grid-column:1/-1}
+.velden input,.velden select{display:block;width:100%;min-height:50px;margin-top:4px;padding:8px 14px;border:0;border-radius:2px;background:#fff;color:var(--inkt);font:inherit}
+.hp{position:absolute;left:-9999px}
+.velden .knop{width:100%}.melding{font-weight:600;color:#ffd77c}.melding:empty{display:none}
+.klaar h3{font-size:clamp(30px,3vw,42px);font-weight:300}.klaar p{margin:16px 0}
+.klaar .acties{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:28px}
+[hidden]{display:none!important}
+
+.wet{background:var(--lucht)}.wet .in{display:grid;grid-template-columns:4fr 7fr;gap:32px clamp(28px,5vw,80px)}
+.wet h2{font-size:clamp(32px,3.4vw,46px)}.wet .leeg{font-weight:400;opacity:.75}
+footer{background:var(--wijn);color:#fff;padding:48px var(--goot)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 48px}footer p{max-width:36em}
+
+@media(max-width:900px){
+ .hero{display:flex;flex-direction:column}.woord{position:static;width:auto;padding:104px var(--goot) 36px}.beeld{height:clamp(300px,68vw,560px)}
+ .plan .in,.duo,.boek .kop,.wet .in{grid-template-columns:minmax(0,1fr)}.plan .in{align-items:start}.zon{min-height:0}
+}
+@media(max-width:620px){
+ .hero nav{gap:22px}.plan .tek text{font-size:.55px}
+ figure,figure+figure{grid-column:1/-1}.breed figcaption{display:block}.breed figcaption p{margin-top:6px}
+}
+@media(max-width:400px){.velden{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Op deze pagina"><a href="#ruimtes">Ruimtes</a><a href="#plan">Plattegrond</a><a href="#bezichtigen">Bezichtigen</a></nav>
+  <div class="woord"><h1 id="naam">Residentie Baert</h1><p id="intro"></p><a class="knop" href="#bezichtigen">Kies een moment</a></div>
+  <div class="beeld" id="hero"></div>
+</header>
+<main>
+<section class="band ruimtes" id="ruimtes"><div class="in" id="platen"><h2>Weinig kamers, wel grote</h2></div></section>
+<section class="band plan" id="plan"><div class="in">
+  <div class="tek"><h2>Plattegrond</h2><div id="tekplan"></div></div>
+  <div><dl id="maten"></dl><p class="nota" id="voorbeeld" hidden>Voorbeeldgegevens. De echte maten, foto’s en teksten volgen.</p></div>
+</div></section>
+<section class="band boek" id="bezichtigen"><div class="in">
+  <div class="kop"><h2>Bezichtigen op afspraak</h2><p id="uitleg"></p></div>
+  <div class="duo">
+    <div><div class="raam" id="raam"></div><p class="zon" id="zon" aria-live="polite"></p></div>
+    <div>
+      <form id="form" novalidate>
+        <fieldset><legend>Dag</legend><div class="dagen" id="dagen"></div></fieldset>
+        <fieldset><legend>Uur</legend><div class="tijden" id="tijden"></div></fieldset>
+        <div class="velden">
+          <label class="vol" for="f-naam">Naam<input id="f-naam" name="naam" autocomplete="name" maxlength="100" required></label>
+          <label class="vol" for="f-email">E-mailadres<input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></label>
+          <label for="f-tel">Telefoon<input id="f-tel" name="telefoon" type="tel" autocomplete="tel" maxlength="40" required></label>
+          <label for="f-pers">Aantal personen<select id="f-pers" name="personen"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+          <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          <p class="melding vol" id="melding" role="alert"></p>
+          <button class="knop vol" id="verstuur">Reserveer bezichtiging</button>
+        </div>
+      </form>
+      <div class="klaar" id="klaar" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</div></section>
+<section class="band wet"><div class="in"><h2>Wettelijke vermeldingen</h2><dl id="wet"></dl></div></section>
+</main>
+<footer><div class="in"><p id="contact"></p><p>Uw gegevens dienen alleen om deze bezichtiging te regelen en worden niet gedeeld.</p></div></footer>
+<script type="module">
+// ─────────────────────────────────────────────────────────────
+//  ALLES WAT JE MOET AANPASSEN STAAT IN DIT BESTAND.
+//  Daarna: npx wrangler deploy
+// ─────────────────────────────────────────────────────────────
+const WONING = {
+  naam: "Residentie Baert",
+  intro: "Een appartement met twee slaapkamers en een breed terras. Te koop, en uitsluitend te bezichtigen op afspraak.",
+  prijs: "Op aanvraag",
+  adres: "", // enkel zichtbaar in de bevestiging na het boeken. Leeg = je bezorgt het adres zelf aan de bezoeker
+
+  // Zet op false zodra de gegevens hieronder echt kloppen. Dan verdwijnt het regeltje "voorbeeldgegevens".
+  voorbeeld: true,
+
+  contact: { naam: "Jens Baert", telefoon: "", email: "" }, // leeg = wordt niet getoond
+
+  // Foto's: zet ze in public/fotos/ en vul het pad in, bv. "fotos/salon.jpg". Leeg = tekening.
+  heroFoto: "",
+  ruimtes: [
+    { id: "keuken", titel: "Keuken", foto: "", tekst: "Een vrijstaand eiland in marmer, kasten in ossenbloedrode lak. Alles wat lawaai maakt, zit achter een deur." },
+    { id: "slaapkamer", titel: "Slaapkamer", foto: "", tekst: "Vijf bij vijf meter, aan de stille kant. Het bed staat waar de ochtend binnenkomt." },
+    { id: "terras", titel: "Terras", foto: "", tekst: "Negen meter breed, over de volle lengte van de leefruimte. Plaats voor een tafel van acht en twee ligstoelen die niemand hoeft te verplaatsen." },
+  ],
+
+  // Plattegrond in meter: [naam, x, y, breedte, diepte]. Oppervlaktes worden hieruit berekend.
+  plan: [
+    ["Leefruimte", 0, 4, 9, 5],
+    ["Keuken", 0, 0, 4.5, 4],
+    ["Inkom", 4.5, 0, 2.5, 4],
+    ["Badkamer", 7, 0, 3, 2.8],
+    ["Nachthal", 7, 2.8, 3, 1.2],
+    ["Slaapkamer 1", 9, 4, 5, 5],
+    ["Slaapkamer 2", 10, 0, 4, 4],
+  ],
+  terras: ["Terras", 0, 9, 9, 2.5],
+
+  // Verplichte vermeldingen bij verkoop in Vlaanderen. Leeg = "Wordt aangevuld".
+  wettelijk: [
+    ["EPC-label en kengetal", ""],
+    ["Unieke code EPC", ""],
+    ["Stedenbouwkundige vergunning", ""],
+    ["Stedenbouwkundige bestemming", ""],
+    ["Voorkooprecht", ""],
+    ["Verkavelingsvergunning", ""],
+    ["Dagvaarding of herstelvordering", ""],
+    ["Overstromingsgevoeligheid (P- en G-score)", ""],
+  ],
+
+  // Bezichtigingen. 0 = zondag, 1 = maandag … 6 = zaterdag
+  uren: {
+    3: ["16:00", "16:45", "17:30"],
+    6: ["10:00", "10:45", "11:30", "14:00", "14:45", "15:30"],
+  },
+  nietOp: [], // bv. ["2027-01-16"]
+  duur: 30, // minuten
+  weken: 4, // hoe ver vooruit men kan boeken
+
+  // Voor de stand van de zon in de tekening. Standaard: Gent.
+  breedtegraad: 51.05,
+  lengtegraad: 3.72,
+};
+
+// ───────────── Vanaf hier niets meer aan te passen ─────────────
+const wandtijdFmt = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Brussels", dateStyle: "short", timeStyle: "short" });
+const wandtijd = (d) => wandtijdFmt.format(d).replace(" ", "T"); // "2027-01-09T10:00", Belgische tijd
+
+function naarUTC(moment) {
+  const g = Date.parse(moment + ":00Z");
+  return new Date(g - (Date.parse(wandtijd(new Date(g)) + ":00Z") - g));
+}
+
+// Alle boekbare momenten, vanaf morgen.
+function momenten(nu = new Date()) {
+  const start = Date.parse(wandtijd(nu).slice(0, 10) + "T12:00:00Z"), uit = [];
+  for (let i = 1; i <= WONING.weken * 7; i++) {
+    const d = new Date(start + i * 864e5), dag = d.toISOString().slice(0, 10);
+    if (WONING.nietOp.includes(dag)) continue;
+    for (const u of WONING.uren[d.getUTCDay()] || []) uit.push(dag + "T" + u);
+  }
+  return uit;
+}
+
+const dagFmt = new Intl.DateTimeFormat("nl-BE", { timeZone: "UTC", weekday: "long", day: "numeric", month: "long" });
+const dagTekst = (m) => dagFmt.format(new Date(m.slice(0, 10) + "T12:00:00Z"));
+const uurTekst = (m) => m.slice(11).replace(":", ".") + " uur";
+
+// Getekende interieurs: staan op de pagina zolang er geen foto's zijn.
+const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+const meng = (a, b, t) => "#" + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * t).toString(16).padStart(2, "0")).join("");
+const klem = (v, a, b) => Math.min(b, Math.max(a, v));
+
+// Kleuren volgens zonnehoogte in graden.
+const STAPPEN = [
+  { h: -9, top: "#10142a", onder: "#27304f", wal: "#26272f", water: "#20294a", muur: "#35101b", vloer: "#5d3f42" },
+  { h: -2, top: "#3d4a70", onder: "#e39a7c", wal: "#33323c", water: "#8d7486", muur: "#451320", vloer: "#7f5b59" },
+  { h: 5, top: "#8fb0c8", onder: "#fbd8a2", wal: "#5d6660", water: "#d9bfa4", muur: "#541626", vloer: "#a27c74" },
+  { h: 16, top: "#8db4cf", onder: "#e6eff2", wal: "#66776c", water: "#b9d0da", muur: "#5a1828", vloer: "#ad8a81" },
+];
+function kleuren(h) {
+  h = klem(h, -9, 16);
+  const i = Math.max(1, STAPPEN.findIndex((s) => h <= s.h)), a = STAPPEN[i - 1], b = STAPPEN[i], t = (h - a.h) / (b.h - a.h);
+  return Object.fromEntries(Object.keys(a).filter((k) => k !== "h").map((k) => [k, meng(a[k], b[k], t)]));
+}
+
+let n = 0;
+// zon = { hoogte, azimut } in graden; azimut 0 = zuid, positief = west.
+function salon({ hoogte, azimut }) {
+  const id = "s" + ++n, k = kleuren(hoogte), op = hoogte > 0, lamp = hoogte < 3;
+  const V = { x: 760, b: 780, y: 80, o: 640 }, M = 200, cx = 1000;
+  // Vlak op de vloer op diepte z (meter) voor het raam.
+  const punt = (x, z) => {
+    const px = x - Math.tan(klem(azimut, -68, 68) * Math.PI / 180) * z * M;
+    return `${(cx + (px - cx) * (1 + z * 0.12)).toFixed(0)},${(640 + z * 72).toFixed(0)}`;
+  };
+  const diep = op ? klem(2.7 / Math.tan(hoogte * Math.PI / 180), 0.4, 3.7) : 0, ruit = V.b / 3;
+  const licht = [0, 1, 2].map((i) => {
+    const l = V.x + i * ruit + 9, r = l + ruit - 18;
+    return `<polygon points="${punt(l, 0)} ${punt(r, 0)} ${punt(r, diep)} ${punt(l, diep)}"/>`;
+  }).join("");
+  const planken = Array.from({ length: 19 }, (_, i) => { const x = -900 + i * 210; return `<path d="M${cx + (x - cx) * 0.62} 640L${cx + (x - cx) * 1.15} 900"/>`; }).join("");
+  const plooi = (x, w) => `<rect x="${x}" y="60" width="${w}" height="592" fill="#fff" opacity="${op ? 0.62 : 0.28}"/>` + [0.2, 0.45, 0.72].map((f) => `<path d="M${x + w * f} 60q7 300 -3 592" stroke="#7d8896" stroke-opacity=".4" stroke-width="5" fill="none"/>`).join("");
+  return `<svg viewBox="0 0 1600 900" preserveAspectRatio="xMaxYMid slice" role="img" aria-label="Tekening van de leefruimte met een groot raam">
+<defs><linearGradient id="${id}l" x2="0" y2="1"><stop stop-color="${k.top}"/><stop offset=".72" stop-color="${k.onder}"/></linearGradient>
+<linearGradient id="${id}w" x2="0" y2="1"><stop stop-color="${k.water}"/><stop offset="1" stop-color="${k.top}"/></linearGradient>
+<linearGradient id="${id}m" x2="1"><stop stop-color="${k.muur}"/><stop offset="1" stop-color="${meng(k.muur, "#1c050b", 0.35)}"/></linearGradient>
+<radialGradient id="${id}g"><stop stop-color="#ffd98a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+<clipPath id="${id}v"><rect x="0" y="640" width="1600" height="260"/></clipPath><clipPath id="${id}r"><rect x="${V.x}" y="${V.y}" width="${V.b}" height="560"/></clipPath></defs>
+<rect width="1600" height="900" fill="url(#${id}m)"/>
+<g clip-path="url(#${id}r)"><rect x="760" y="80" width="780" height="560" fill="url(#${id}l)"/>
+${op ? `<circle cx="${1150 + klem(azimut, -60, 60) * 6}" cy="${klem(452 - hoogte * 9, 20, 452)}" r="34" fill="#fff6d8"/>` : `<circle cx="1385" cy="180" r="22" fill="#f3efe2"/>`}
+<path d="M740 470q50-16 110-9 60-15 130-4 80-13 150 2 90-13 170 0 70-11 140 1 60-8 120 5v40H740z" fill="${meng(k.wal, k.onder, 0.5)}"/><g fill="${meng(k.wal, k.onder, 0.28)}"><ellipse cx="1090" cy="433" rx="15" ry="66"/><ellipse cx="1126" cy="424" rx="18" ry="76"/><ellipse cx="1163" cy="430" rx="16" ry="69"/><ellipse cx="1199" cy="422" rx="18" ry="78"/><ellipse cx="1236" cy="432" rx="16" ry="67"/></g>
+<path d="M740 484q26-30 60-14 30-26 66 0 40-16 60 10 130 10 350 6 20-26 54-14 34-30 70-4 40-22 70 4 40-14 90 8v26H740z" fill="${k.wal}"/>
+<rect x="740" y="500" width="820" height="150" fill="url(#${id}w)"/><path d="M820 530h180M1090 548h240M900 572h120M1290 528h170" stroke="#fff" stroke-opacity=".35" stroke-width="3"/></g>
+<g fill="none" stroke="#1f070d" stroke-width="10"><rect x="760" y="80" width="780" height="560"/><path d="M1020 80v560M1280 80v560"/></g>
+<rect y="640" width="1600" height="260" fill="${k.vloer}"/><g stroke="#3d1a1c" stroke-opacity=".22" stroke-width="2">${planken}</g>
+<g clip-path="url(#${id}v)" fill="#ffe2a3" opacity="${op ? 0.8 : 0}">${licht}</g>
+<rect y="632" width="760" height="10" fill="#1f070d" opacity=".45"/>
+${plooi(690, 112)}${plooi(1500, 100)}
+<path d="M790 800L1470 800 1440 762 850 762z" fill="#2b0d13" opacity=".3"/>
+<rect x="880" y="588" width="560" height="130" rx="40" fill="#8fa7b8"/><rect x="842" y="640" width="82" height="126" rx="36" fill="#a9bfcd"/><rect x="1396" y="640" width="82" height="126" rx="36" fill="#7f98aa"/>
+<rect x="905" y="672" width="256" height="70" rx="22" fill="#c6d6e0"/><rect x="1163" y="672" width="250" height="70" rx="22" fill="#b7cad6"/><rect x="900" y="732" width="520" height="38" rx="8" fill="#8fa7b8"/>
+<rect x="930" y="606" width="112" height="84" rx="22" fill="#f0c25c" transform="rotate(-7 986 648)"/><rect x="1296" y="608" width="96" height="78" rx="22" fill="#6b1b2e" transform="rotate(8 1344 646)"/>
+<ellipse cx="1130" cy="862" rx="150" ry="16" fill="#2b0d13" opacity=".35"/><path d="M1068 800h110l-12 58h-86z" fill="#cbb9b0"/><path d="M1130 800h48l-12 58h-36z" fill="#a89389"/><ellipse cx="1123" cy="798" rx="142" ry="22" fill="#a89389"/><ellipse cx="1123" cy="791" rx="142" ry="22" fill="#eee4dd"/>
+<path d="M1158 788q-24-8-16-34 4-14-2-26h26q-6 12-2 26 8 26-6 34z" fill="#5a1828"/><path d="M1152 730q-6-60 18-104M1156 690q26-16 34-42M1152 700q-22-14-28-40" stroke="#33251f" stroke-width="4" fill="none"/><g fill="#fbf3ee"><circle cx="1170" cy="624" r="12"/><circle cx="1192" cy="645" r="10"/><circle cx="1122" cy="656" r="11"/><circle cx="1158" cy="662" r="8"/></g>
+<ellipse cx="560" cy="842" rx="170" ry="18" fill="#2b0d13" opacity=".35"/><path d="M400 760q-14-150 150-154 170 0 160 154-4 66-62 72H460q-54-6-60-72z" fill="#d9a73f"/><path d="M432 742q0-100 122-102 120 2 122 102z" fill="#c08f2f"/><path d="M420 742h268q16 0 14 34-4 50-54 54H460q-48-4-54-54-2-34 14-34z" fill="#f0c25c"/>
+${lamp ? `<circle cx="640" cy="330" r="430" fill="url(#${id}g)"/>` : ""}
+<path d="M745 668V300q0-54-52-54" fill="none" stroke="#1f070d" stroke-width="7"/><ellipse cx="745" cy="670" rx="50" ry="9" fill="#1f070d"/><path d="M628 312q4-62 62-66 58 4 62 66z" fill="${lamp ? "#fff0c4" : "#e9e2df"}"/>
+</svg>`;
+}
+
+const keuken = `<svg viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Tekening van de keuken met marmeren eiland">
+<defs><linearGradient id="km" x2=".3" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#dfe3e6"/></linearGradient><clipPath id="ke"><rect x="170" y="560" width="850" height="250"/></clipPath></defs>
+<rect width="1200" height="900" fill="#e3dcd9"/><path d="M0 90L520 0H820L0 520z" fill="#fff3d3"/>
+<rect x="690" width="510" height="740" fill="#5a1828"/><path d="M690 0h170L690 210z" fill="#7a2439"/><path d="M860 0v740M1030 0v740M690 400h510" stroke="#34101a" stroke-width="4"/><g fill="#f0c25c"><rect x="838" y="330" width="7" height="56" rx="3"/><rect x="1008" y="330" width="7" height="56" rx="3"/><rect x="1176" y="330" width="7" height="56" rx="3"/></g>
+<rect x="60" y="330" width="560" height="16" fill="#4a3530"/><path d="M60 346h560l-14 14H74z" fill="#2b0d13" opacity=".18"/><path d="M110 330v-70q0-16 26-16t26 16v70z" fill="#8fa7b8"/><path d="M190 330v-96h34v96z" fill="#5a1828"/><path d="M250 330q-14-44 26-50 40 6 26 50z" fill="#f7f3f1"/><path d="M420 330q-44-8-44-44h124q0 36-44 44z" fill="#d9a73f"/><path d="M540 330v-56h46v56z" fill="#c6d6e0"/>
+<rect y="740" width="1200" height="160" fill="#a27c74"/><path d="M0 800h1200M0 850h1200" stroke="#7c5650" stroke-width="3"/><path d="M130 810h930l70 56H190z" fill="#2b0d13" opacity=".3"/>
+<rect x="170" y="560" width="850" height="250" fill="url(#km)"/><g clip-path="url(#ke)" fill="none" stroke="#8f9aa3" stroke-opacity=".7"><path d="M150 640q180-20 260 60t250 50 230-110 200-30" stroke-width="7"/><path d="M300 540q40 110 150 140t160 160M690 540q-20 90 60 130t120 160M860 560q70 40 180 40" stroke-width="3"/></g>
+<rect x="140" y="528" width="910" height="40" rx="3" fill="#fff"/><rect x="140" y="560" width="910" height="10" fill="#b9c2c8"/>
+<path d="M720 528V420q0-44 44-44t44 40" fill="none" stroke="#2f2527" stroke-width="12"/><path d="M300 528q-70-4-80-52h240q-10 48-80 52z" fill="#8fa7b8"/><g fill="#f0c25c"><circle cx="290" cy="458" r="30"/><circle cx="350" cy="446" r="34"/><circle cx="408" cy="460" r="28"/></g><path d="M222 476h236v10H226z" fill="#6d8698"/>
+<g stroke="#2f2527" stroke-width="4"><path d="M380 0v190M600 0v190"/></g><g fill="#f0c25c"><path d="M310 250q0-64 70-66 70 2 70 66z"/><path d="M530 250q0-64 70-66 70 2 70 66z"/></g><g fill="#fff3d3"><ellipse cx="380" cy="250" rx="70" ry="11"/><ellipse cx="600" cy="250" rx="70" ry="11"/></g></svg>`;
+
+const slaapkamer = `<svg viewBox="0 0 900 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Tekening van de slaapkamer in ochtendlicht">
+<rect width="900" height="900" fill="#5f7a8e"/><g fill="#ffe2a3" opacity=".85"><path d="M430 90l130-30v170l-130 26zM576 56l130-30v172l-130 28zM430 274l130-26v150H430zM576 244l130-28v182H576z"/></g>
+<rect y="700" width="900" height="200" fill="#a27c74"/><path d="M0 760h900M0 830h900" stroke="#7c5650" stroke-width="3"/>
+<rect x="110" y="392" width="640" height="300" rx="26" fill="#3d1019"/><path d="M270 392v300M430 392v300M590 392v300" stroke="#2a0910" stroke-width="5"/>
+<path d="M70 850h760l-40-50H110z" fill="#2b0d13" opacity=".3"/><rect x="120" y="560" width="620" height="260" rx="30" fill="#f7f5f3"/>
+<rect x="160" y="488" width="250" height="118" rx="40" fill="#fff"/><rect x="450" y="488" width="250" height="118" rx="40" fill="#e8ecef"/><rect x="330" y="530" width="200" height="90" rx="36" fill="#f0c25c"/>
+<path d="M100 640q330-36 660 0v170q-10 26-40 26H140q-34 0-40-26z" fill="#dfe6ea"/><path d="M100 712q330-34 660 0v98q-10 26-40 26H140q-34 0-40-26z" fill="#6b1b2e"/><path d="M260 698q-10 70 6 136M520 696q14 70-4 138" stroke="#4a1220" stroke-width="6" fill="none"/>
+<rect x="780" y="640" width="120" height="180" fill="#cbb9b0"/><rect x="770" y="626" width="130" height="18" fill="#eee4dd"/><path d="M836 626v-70" stroke="#2f2527" stroke-width="7"/><path d="M784 556l20-76h64l20 76z" fill="#fff3d3"/></svg>`;
+
+const terras = `<svg viewBox="0 0 1600 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Tekening van het terras bij avond">
+<defs><linearGradient id="tl" x2="0" y2="1"><stop stop-color="#6f8fae"/><stop offset=".55" stop-color="#e8b49a"/><stop offset="1" stop-color="#ffd98f"/></linearGradient><linearGradient id="tw" x2="0" y2="1"><stop stop-color="#f5c793"/><stop offset="1" stop-color="#6f8398"/></linearGradient></defs>
+<rect width="1600" height="400" fill="url(#tl)"/><circle cx="1050" cy="286" r="58" fill="#fff3cf"/>
+<path d="M0 336q120-20 260-8 160-18 320 0 180-16 360 2 170-18 330-2 170-14 330 4v50H0z" fill="#a98a8c"/><g fill="#6d5f69"><ellipse cx="610" cy="296" rx="18" ry="78"/><ellipse cx="652" cy="283" rx="22" ry="93"/><ellipse cx="696" cy="291" rx="20" ry="84"/><ellipse cx="740" cy="280" rx="22" ry="96"/><ellipse cx="784" cy="293" rx="19" ry="82"/><ellipse cx="1330" cy="306" rx="16" ry="67"/><ellipse cx="1370" cy="295" rx="18" ry="80"/><ellipse cx="1412" cy="303" rx="16" ry="71"/></g><path d="M0 352q50-52 110-22 50-40 110 0 50-26 90 14 330 16 780 6 40-44 96-20 50-44 110-6 60-36 110 4 80-30 194 10v40H0z" fill="#4f4a55"/>
+<rect y="372" width="1600" height="170" fill="url(#tw)"/><path d="M980 392h150M1000 412h110M960 434h190M1010 458h90M200 420h180M520 446h200M1290 430h190" stroke="#fff3cf" stroke-opacity=".7" stroke-width="5"/>
+<g fill="#fff" fill-opacity=".2"><rect y="380" width="1600" height="160"/></g><path d="M0 378h1600" stroke="#2f1016" stroke-width="9"/><path d="M400 378v164M800 378v164M1200 378v164" stroke="#2f1016" stroke-width="4"/>
+<rect y="540" width="1600" height="140" fill="#cdb8ad"/><path d="M0 580h1600M0 630h1600" stroke="#a89389" stroke-width="3"/>
+<path d="M520 640h420l-50-34H560zM1010 640h420l-50-34h-330z" fill="#2b0d13" opacity=".25"/>
+${[0, 490].map((x) => `<g transform="translate(${x})"><path d="M540 540l-60-116q-6-18 14-20h20l84 130h300q14 0 14 16v14H560q-14 0-20-24z" fill="#5a1828"/><path d="M512 404l84 130h300" fill="none" stroke="#e7edf0" stroke-width="20" stroke-linejoin="round"/><path d="M580 562v62M880 562v62" stroke="#2f1016" stroke-width="9"/></g>`).join("")}
+<path d="M212 520q-14-120 10-220M218 400q-46-40-60-80M220 380q50-30 66-74" stroke="#4a3530" stroke-width="13" fill="none"/><g fill="#5f7657"><ellipse cx="150" cy="270" rx="92" ry="62"/><ellipse cx="278" cy="256" rx="96" ry="66"/><ellipse cx="214" cy="194" rx="104" ry="68"/></g><g fill="#7f9672"><ellipse cx="250" cy="178" rx="62" ry="36"/><ellipse cx="304" cy="240" rx="50" ry="30"/><ellipse cx="144" cy="252" rx="46" ry="26"/></g><path d="M140 510h150l-20 130H160z" fill="#f0c25c"/><path d="M226 510h64l-20 130h-44z" fill="#d9a73f"/></svg>`;
+
+const TEKENING = { keuken, slaapkamer, terras };
+
+
+
+
+const W = WONING, $ = (i) => document.getElementById(i);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const getal = (v) => v.toLocaleString("nl-BE", { maximumFractionDigits: 1 });
+const DEMO = !!document.querySelector("meta[name=demo]"); // voorbeeldversie zonder server
+
+/* Inhoud */
+document.title = $("naam").textContent = W.naam;
+$("intro").textContent = W.intro;
+$("voorbeeld").hidden = !W.voorbeeld;
+$("uitleg").textContent = `Een bezoek duurt ${W.duur} minuten, en u bent die tijd de enige bezoeker.`;
+$("hero").innerHTML = W.heroFoto ? `<img src="${esc(W.heroFoto)}" alt="De leefruimte">` : salon({ hoogte: 13, azimut: 34 });
+$("platen").insertAdjacentHTML("beforeend", W.ruimtes.map((r, i) => `<figure class="${i % 3 === 2 ? "breed" : ""}"><div>${r.foto ? `<img src="${esc(r.foto)}" alt="${esc(r.titel)}" loading="lazy">` : TEKENING[r.id] || ""}</div><figcaption><h3>${esc(r.titel)}</h3><p>${esc(r.tekst)}</p></figcaption></figure>`).join(""));
+$("wet").innerHTML = W.wettelijk.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd class="${v ? "" : "leeg"}">${esc(v || "Wordt aangevuld")}</dd></div>`).join("");
+const c = W.contact;
+$("contact").innerHTML = [esc(c.naam), c.telefoon && `<a href="tel:${esc(c.telefoon.replace(/[^\d+]/g, ""))}">${esc(c.telefoon)}</a>`, c.email && `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`].filter(Boolean).join("<br>");
+
+/* Plattegrond */
+{
+  const T = W.terras, alle = T ? [...W.plan, T] : W.plan;
+  const b = Math.max(...alle.map((r) => r[1] + r[3])), h = Math.max(...alle.map((r) => r[2] + r[4]));
+  const kleur = (r) => r === T ? "#c6d6e0" : /slaap/i.test(r[0]) ? "#f7e6bd" : /leef/i.test(r[0]) ? "#f0c25c" : "#f1ecee";
+  $("tekplan").innerHTML = `<svg viewBox="-.12 -.12 ${b + 0.24} ${h + 0.24}" role="img" aria-label="Schematische plattegrond">` + alle.map((r) => {
+    const [n, x, y, w, d] = r, smal = d < 1.5;
+    return `<rect x="${x}" y="${y}" width="${w}" height="${d}" fill="${kleur(r)}" stroke="#5a1828" stroke-width="${r === T ? 0.05 : 0.16}"/><text x="${x + 0.3}" y="${y + (smal ? 0.74 : 0.7)}">${esc(n)}</text>`;
+  }).join("") + "</svg>";
+  const m2 = (r) => r[3] * r[4], som = W.plan.reduce((s, r) => s + m2(r), 0);
+  const rij = (k, v, cls = "") => `<div class="${cls}"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`;
+  $("maten").innerHTML = W.plan.map((r) => rij(r[0], getal(m2(r)) + " m²")).join("") + rij("Bewoonbaar", getal(som) + " m²", "tot") + (T ? rij("Terras", getal(m2(T)) + " m²", "tot") : "") + rij("Prijs", W.prijs, "tot");
+}
+
+/* Zonnestand: hoogte boven de horizon en richting (0 = zuid, + = west) */
+function zon(moment) {
+  const t = naarUTC(moment), rad = Math.PI / 180, dag = (t - Date.UTC(t.getUTCFullYear(), 0, 0)) / 864e5;
+  const B = 2 * Math.PI * (dag - 81) / 364, eot = 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+  const decl = 23.45 * rad * Math.sin(2 * Math.PI * (284 + dag) / 365), phi = W.breedtegraad * rad;
+  const H = (t.getUTCHours() + t.getUTCMinutes() / 60 + W.lengtegraad / 15 + eot / 60 - 12) * 15 * rad;
+  return {
+    hoogte: Math.asin(Math.sin(phi) * Math.sin(decl) + Math.cos(phi) * Math.cos(decl) * Math.cos(H)) / rad,
+    azimut: Math.atan2(Math.sin(H), Math.cos(H) * Math.sin(phi) - Math.tan(decl) * Math.cos(phi)) / rad,
+  };
+}
+
+/* Boeken */
+const form = $("form");
+let bezet = new Set(), dag = "", moment = "";
+const alle = momenten(), dagen = [...new Set(alle.map((m) => m.slice(0, 10)))];
+const vrij = (d) => alle.filter((m) => m.startsWith(d) && !bezet.has(m));
+const kort = (d, o) => new Intl.DateTimeFormat("nl-BE", { timeZone: "UTC", ...o }).format(new Date(d + "T12:00:00Z"));
+
+function toonLicht() {
+  if (!moment) { $("raam").innerHTML = salon({ hoogte: 13, azimut: 34 }); $("zon").textContent = ""; return; }
+  const z = zon(moment), g = Math.round(z.hoogte);
+  $("raam").innerHTML = salon(z);
+  const dan = `${dagTekst(moment)} om ${uurTekst(moment)}`;
+  $("zon").textContent = dan[0].toUpperCase() + dan.slice(1) + (g > 0 ? `. De zon staat dan ${g}° hoog.` : ". De zon is dan onder, de lampen branden.");
+}
+function toonTijden() {
+  $("tijden").innerHTML = alle.filter((m) => m.startsWith(dag)).map((m) => `<label class="keuze"><input type="radio" name="moment" value="${m}" id="t-${m.slice(11).replace(":", "")}" ${bezet.has(m) ? "disabled" : ""} ${m === moment ? "checked" : ""}><span>${m.slice(11).replace(":", ".")}</span></label>`).join("");
+}
+function kiesDag(d) { dag = d; moment = vrij(d)[0] || ""; toonTijden(); toonLicht(); }
+function toonDagen() {
+  $("dagen").innerHTML = dagen.map((d) => `<label class="keuze"><input type="radio" name="dag" value="${d}" id="d-${d}" ${vrij(d).length ? "" : "disabled"} ${d === dag ? "checked" : ""}><span>${kort(d, { weekday: "short" })}<b>${+d.slice(8)}</b>${kort(d, { month: "short" })}</span></label>`).join("");
+}
+async function laad() {
+  if (!DEMO) {
+    const r = await fetch("/api/momenten");
+    if (!r.ok) throw new Error(r.status);
+    bezet = new Set((await r.json()).bezet);
+  }
+  const eerste = dagen.find((d) => vrij(d).length);
+  if (!dag) kiesDag(eerste || "");
+  else if (bezet.has(moment)) moment = ""; // net weggekaapt: bezoeker kiest zelf opnieuw
+  toonDagen(); toonTijden(); toonLicht();
+  $("verstuur").disabled = !eerste;
+  if (!eerste) meld("Alle momenten zijn volzet. Kom later terug voor nieuwe data.");
+}
+const meld = (t) => { $("melding").textContent = t; };
+
+form.addEventListener("change", (e) => {
+  if (e.target.name === "dag") kiesDag(e.target.value);
+  if (e.target.name === "moment") { moment = e.target.value; toonLicht(); }
+});
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault(); meld("");
+  const mis = [["f-naam", "Vul uw naam in."], ["f-email", "Controleer uw e-mailadres."], ["f-tel", "Vul uw telefoonnummer in."]].find(([i]) => !$(i).checkValidity());
+  if (mis) { meld(mis[1]); $(mis[0]).focus(); return; }
+  if (!moment) { meld("Kies eerst een uur."); return; }
+  const v = { ...Object.fromEntries(new FormData(form)), moment }, knop = $("verstuur");
+  knop.disabled = true; knop.textContent = "Bezig met reserveren";
+  try {
+    if (!DEMO) {
+      const r = await fetch("/api/boek", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(v) });
+      if (!r.ok) {
+        const f = (await r.json().catch(() => ({}))).fout || "Reserveren lukt nu niet. Probeer het opnieuw.";
+        if (r.status === 409) await laad().catch(() => {});
+        meld(f); return;
+      }
+    }
+    bevestig(moment);
+  } catch { meld("Geen verbinding. Uw bezichtiging is niet bevestigd, probeer het opnieuw."); }
+  finally { knop.disabled = false; knop.textContent = "Reserveer bezichtiging"; }
+});
+
+function bevestig(m) {
+  const k = $("klaar"), van = naarUTC(m), tot = new Date(+van + W.duur * 6e4), z = (d) => d.toISOString().replace(/[-:]|\.\d+/g, "");
+  k.innerHTML = DEMO
+    ? `<h3>Zo ziet de bevestiging eruit</h3><p>${esc(dagTekst(m))} om ${esc(uurTekst(m))}.</p><p>Dit is een voorbeeldversie: er is niets gereserveerd of verstuurd.</p><div class="acties"><button class="knop" id="terug">Terug naar de kalender</button></div>`
+    : `<h3>Uw bezichtiging is gereserveerd</h3><p>${esc(dagTekst(m))} om ${esc(uurTekst(m))}, ${W.duur} minuten.</p><p>${W.adres ? "Adres: " + esc(W.adres) : "Het adres krijgt u van " + esc(W.contact.naam) + "."}</p><div class="acties"><a class="knop" id="ics" download="bezichtiging.ics">Zet in mijn agenda</a></div>`;
+  if (DEMO) $("terug").onclick = () => { k.hidden = true; form.hidden = false; };
+  else {
+    const t = (s) => s.replace(/[\\;,]/g, "\\$&");
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//bezichtiging//nl", "BEGIN:VEVENT", `UID:${z(van)}@bezichtiging`, `DTSTAMP:${z(new Date())}`, `DTSTART:${z(van)}`, `DTEND:${z(tot)}`, `SUMMARY:${t("Bezichtiging " + W.naam)}`, ...(W.adres ? [`LOCATION:${t(W.adres)}`] : []), "END:VEVENT", "END:VCALENDAR", ""].join("\r\n");
+    $("ics").href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+  }
+  form.reset(); form.hidden = true; k.hidden = false; k.focus();
+  toonDagen(); toonTijden();
+}
+
+laad().catch(() => {
+  toonLicht(); $("verstuur").disabled = true;
+  meld("De kalender laadt niet. Ververs de pagina om het opnieuw te proberen.");
+});
+
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(e.id)was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

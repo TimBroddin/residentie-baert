@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<title>Residentie Baert</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Appartement te koop met twee slaapkamers en een breed terras. Bezichtigen op afspraak.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%235a1828' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23f0c25c' d='M8 6h7v20H8zM17 6h7v20h-7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ysabeau:wght@300;400;500;600&display=swap">
+<style>
+:root{--wijn:#5a1828;--diep:#35101b;--lucht:#c6d6e0;--zon:#f0c25c;--wit:#fff;--inkt:#2a0d15;--goot:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;color-scheme:light;background:var(--wit);color:var(--inkt);font:400 18px/1.55 Ysabeau,Optima,Candara,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+h1,h2,h3,p,dl,dd,fieldset{margin:0;padding:0;border:0}
+h1,h2{font-weight:300;line-height:1.02;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(50px,7.4vw,112px)}h2{font-size:clamp(38px,5vw,68px)}h3{font-size:28px;font-weight:400;line-height:1.15}
+svg,img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--zon);outline-offset:3px}
+.band{padding:clamp(64px,9vw,136px) var(--goot)}
+.in{max-width:1320px;margin:auto}
+.knop{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border:0;border-radius:2px;background:var(--zon);color:var(--inkt);font:inherit;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer}
+.knop:hover{background:#ffd77c}.knop[disabled]{opacity:.55;cursor:default}
+
+.hero{position:relative;background:var(--wijn);color:#fff;overflow:hidden}
+.hero nav{position:absolute;z-index:2;inset:0 0 auto;display:flex;gap:8px 30px;padding:18px var(--goot)}
+.hero nav a{text-decoration:none;padding:10px 0;font-weight:500}.hero nav a:hover{text-decoration:underline}
+.beeld{height:clamp(620px,56.25vw,940px)}
+.woord{position:absolute;z-index:1;left:var(--goot);top:clamp(100px,10vw,170px);width:min(35vw,540px)}
+.woord p{font-size:clamp(18px,1.55vw,23px);line-height:1.45;margin:24px 0 32px;max-width:25em}
+
+.ruimtes{background:var(--lucht)}
+.ruimtes .in{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(44px,5vw,76px) clamp(20px,3vw,44px)}
+.ruimtes h2{grid-column:1/-1;max-width:13em}
+figure{margin:0;grid-column:span 7}figure+figure{grid-column:span 5}figure.breed{grid-column:1/-1}
+figure>div{height:clamp(300px,42vw,600px);overflow:hidden}.breed>div{height:clamp(260px,36vw,560px)}
+figcaption{padding-top:18px}figcaption p{max-width:34em;margin-top:6px}
+.breed figcaption{display:grid;grid-template-columns:5fr 7fr;gap:0 44px}.breed figcaption p{margin:2px 0 0}
+
+.plan .in{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,96px);align-items:end}
+.plan h2{margin-bottom:28px}.plan .tek svg{height:auto;overflow:visible}
+.plan .tek text{font:500 .42px Ysabeau,Optima,sans-serif;fill:var(--inkt);font-variant-numeric:lining-nums}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:9px 0;border-bottom:1px solid #2a0d1526}
+dl dd{text-align:right;font-weight:500}dl .tot{font-size:26px;border:0;padding-top:18px}dl .tot dd{font-weight:400}
+.nota{font-size:16px;margin-top:22px;opacity:.8}
+
+.boek{background:var(--diep);color:#fff}
+.boek .kop{display:grid;grid-template-columns:7fr 5fr;gap:20px clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.boek .kop p{max-width:30em}
+.duo{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,80px)}
+.raam{height:clamp(260px,34vw,500px);overflow:hidden}
+.zon{margin-top:16px;font-size:20px;min-height:3.1em}
+legend{padding:0;font-weight:600;font-size:20px;margin-bottom:12px}
+fieldset+fieldset,.velden{margin-top:30px}
+.dagen{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:4px;padding:4px 4px 12px;margin:-4px;scrollbar-color:#ffffff55 transparent;scrollbar-width:thin}
+.keuze{position:relative;flex:none;scroll-snap-align:start}
+.keuze input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.keuze span{display:grid;place-items:center;min-height:48px;padding:8px 16px;border:1px solid #ffffff59;border-radius:2px;line-height:1.2;text-align:center;font-weight:500}
+.dagen .keuze span{min-width:84px;min-height:96px;align-content:center}.dagen b{font-size:34px;font-weight:300;line-height:1}
+.keuze input:hover+span{border-color:#fff}.keuze input:checked+span{background:var(--zon);border-color:var(--zon);color:var(--inkt)}
+.keuze input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+.keuze input:disabled{cursor:default}.keuze input:disabled+span{border-color:#ffffff26;color:#ffffff8c;text-decoration:line-through}
+.tijden{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.velden{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.velden label{display:block;font-weight:500}.velden .vol{grid-column:1/-1}
+.velden input,.velden select{display:block;width:100%;min-height:50px;margin-top:4px;padding:8px 14px;border:0;border-radius:2px;background:#fff;color:var(--inkt);font:inherit}
+.hp{position:absolute;left:-9999px}
+.velden .knop{width:100%}.melding{font-weight:600;color:#ffd77c}.melding:empty{display:none}
+.klaar h3{font-size:clamp(30px,3vw,42px);font-weight:300}.klaar p{margin:16px 0}
+.klaar .acties{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-top:28px}
+[hidden]{display:none!important}
+
+.wet{background:var(--lucht)}.wet .in{display:grid;grid-template-columns:4fr 7fr;gap:32px clamp(28px,5vw,80px)}
+.wet h2{font-size:clamp(32px,3.4vw,46px)}.wet .leeg{font-weight:400;opacity:.75}
+footer{background:var(--wijn);color:#fff;padding:48px var(--goot)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 48px}footer p{max-width:36em}
+
+@media(max-width:900px){
+ .hero{display:flex;flex-direction:column}.woord{position:static;width:auto;padding:104px var(--goot) 36px}.beeld{height:clamp(300px,68vw,560px)}
+ .plan .in,.duo,.boek .kop,.wet .in{grid-template-columns:minmax(0,1fr)}.plan .in{align-items:start}.zon{min-height:0}
+}
+@media(max-width:620px){
+ .hero nav{gap:22px}.plan .tek text{font-size:.55px}
+ figure,figure+figure{grid-column:1/-1}.breed figcaption{display:block}.breed figcaption p{margin-top:6px}
+}
+@media(max-width:400px){.velden{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <nav aria-label="Op deze pagina"><a href="#ruimtes">Ruimtes</a><a href="#plan">Plattegrond</a><a href="#bezichtigen">Bezichtigen</a></nav>
+  <div class="woord"><h1 id="naam">Residentie Baert</h1><p id="intro"></p><a class="knop" href="#bezichtigen">Kies een moment</a></div>
+  <div class="beeld" id="hero"></div>
+</header>
+<main>
+<section class="band ruimtes" id="ruimtes"><div class="in" id="platen"><h2>Weinig kamers, wel grote</h2></div></section>
+<section class="band plan" id="plan"><div class="in">
+  <div class="tek"><h2>Plattegrond</h2><div id="tekplan"></div></div>
+  <div><dl id="maten"></dl><p class="nota" id="voorbeeld" hidden>Voorbeeldgegevens. De echte maten, foto’s en teksten volgen.</p></div>
+</div></section>
+<section class="band boek" id="bezichtigen"><div class="in">
+  <div class="kop"><h2>Bezichtigen op afspraak</h2><p id="uitleg"></p></div>
+  <div class="duo">
+    <div><div class="raam" id="raam"></div><p class="zon" id="zon" aria-live="polite"></p></div>
+    <div>
+      <form id="form" novalidate>
+        <fieldset><legend>Dag</legend><div class="dagen" id="dagen"></div></fieldset>
+        <fieldset><legend>Uur</legend><div class="tijden" id="tijden"></div></fieldset>
+        <div class="velden">
+          <label class="vol" for="f-naam">Naam<input id="f-naam" name="naam" autocomplete="name" maxlength="100" required></label>
+          <label class="vol" for="f-email">E-mailadres<input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></label>
+          <label for="f-tel">Telefoon<input id="f-tel" name="telefoon" type="tel" autocomplete="tel" maxlength="40" required></label>
+          <label for="f-pers">Aantal personen<select id="f-pers" name="personen"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+          <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+          <p class="melding vol" id="melding" role="alert"></p>
+          <button class="knop vol" id="verstuur">Reserveer bezichtiging</button>
+        </div>
+      </form>
+      <div class="klaar" id="klaar" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</div></section>
+<section class="band wet"><div class="in"><h2>Wettelijke vermeldingen</h2><dl id="wet"></dl></div></section>
+</main>
+<footer><div class="in"><p id="contact"></p><p>Uw gegevens dienen alleen om deze bezichtiging te regelen en worden niet gedeeld.</p></div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

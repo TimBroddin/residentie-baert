@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl-BE"><head><meta charset="utf-8"><title>Beheer bezichtigingen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ysabeau:wght@300;400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#2a0d15;font:18px/1.5 Ysabeau,Optima,sans-serif;font-variant-numeric:lining-nums}
+header{background:#5a1828;color:#fff;padding:32px 20px}main,header>div{max-width:820px;margin:auto}main{padding:28px 20px 80px}
+h1{margin:0;font-weight:300;font-size:42px;line-height:1.1}h2{font-weight:500;font-size:22px;margin:36px 0 6px}
+button,input{min-height:46px;padding:8px 16px;border-radius:2px;border:1px solid #5a1828;font:500 17px Ysabeau,Optima,sans-serif;background:#fff;color:inherit}button{cursor:pointer}form{display:flex;flex-wrap:wrap;gap:10px;align-items:end}label{display:grid;gap:4px}form button{background:#f0c25c;border-color:#f0c25c}
+.rij{display:grid;grid-template-columns:70px 1fr auto;gap:14px;align-items:center;padding:9px 12px;border-bottom:1px solid #2a0d1526}.boeking{background:#f7e6bd}.blok{color:#2a0d15a6}.rij p{margin:0;overflow-wrap:anywhere}a{color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid #5a1828;outline-offset:2px}
+</style></head><body>
+<header><div><h1>Bezichtigingen</h1></div></header>
+<main><form id="login"><label>Wachtwoord<input id="ww" type="password" autocomplete="current-password" required></label><button>Open agenda</button></form>
+<p id="fout" role="alert"></p><div id="lijst"></div></main>
+<script type="module">
+import { dagTekst } from "./woning.js";
+const $ = (i) => document.getElementById(i);
+let ww = sessionStorage.getItem("ww") || "";
+const api = async (method = "GET", moment) => {
+  const r = await fetch("/api/beheer", { method, headers: { authorization: "Bearer " + ww, "content-type": "application/json" }, body: moment ? JSON.stringify({ moment }) : undefined });
+  const d = await r.json();
+  if (!r.ok) throw Object.assign(new Error(d.fout), { status: r.status });
+  return d;
+};
+const el = (tag, tekst, cls) => { const e = document.createElement(tag); if (tekst != null) e.textContent = tekst; if (cls) e.className = cls; return e; };
+async function toon() {
+  try {
+    const { boekingen, momenten } = await api();
+    const per = new Map(boekingen.map((b) => [b.moment, b]));
+    $("login").hidden = true; $("fout").textContent = ""; $("lijst").replaceChildren();
+    let dag = "";
+    for (const m of [...new Set([...momenten, ...per.keys()])].sort()) {
+      if (m.slice(0, 10) !== dag) { dag = m.slice(0, 10); $("lijst").append(el("h2", dagTekst(m))); }
+      const b = per.get(m), rij = el("div", null, "rij " + (b?.soort || "")), info = el("p");
+      if (b?.soort === "boeking") {
+        info.append(el("strong", b.naam), ` (${b.personen} pers.)`, el("br"));
+        const t = el("a", b.telefoon); t.href = "tel:" + b.telefoon.replace(/[^\d+]/g, "");
+        const e = el("a", b.email); e.href = "mailto:" + b.email; info.append(t, ", ", e);
+      } else info.textContent = b ? "Geblokkeerd" : "Vrij";
+      const k = el("button", b ? (b.soort === "blok" ? "Geef vrij" : "Annuleer") : "Blokkeer");
+      k.onclick = async () => {
+        if (b?.soort === "boeking" && !confirm(`Bezichtiging van ${b.naam} annuleren? De bezoeker krijgt geen bericht, dus verwittig zelf.`)) return;
+        k.disabled = true;
+        try { await api(b ? "DELETE" : "POST", m); await toon(); } catch (e) { await toon(); $("fout").textContent = e.message; }
+      };
+      rij.append(el("span", m.slice(11).replace(":", ".")), info, k); $("lijst").append(rij);
+    }
+  } catch (e) { $("fout").textContent = e.message; if (e.status === 401) { sessionStorage.removeItem("ww"); $("login").hidden = false; } }
+}
+$("login").onsubmit = (e) => { e.preventDefault(); ww = $("ww").value; sessionStorage.setItem("ww", ww); toon(); };
+if (ww) toon();
+</script></body></html>
